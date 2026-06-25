@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aqsa Sabir | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+position:fixed;
+width:100%;
+top:0;
+background:rgba(15,23,42,.95);
+padding:15px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+section{
+padding:100px 10%;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+flex-direction:column;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.hero h1 span{
+color:#38bdf8;
+}
+
+.hero h2{
+margin-top:10px;
+font-weight:400;
+}
+
+.hero p{
+max-width:700px;
+margin:20px auto;
+color:#cbd5e1;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#38bdf8;
+color:white;
+border-radius:30px;
+text-decoration:none;
+margin:10px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#38bdf8;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 2fr;
+gap:40px;
+align-items:center;
+}
+
+.profile{
+width:250px;
+height:250px;
+border-radius:50%;
+overflow:hidden;
+background:#1e293b;
+margin:auto;
+border:5px solid #38bdf8;
+box-shadow:0 0 25px rgba(56,189,248,.5);
+}
+
+.profile img{
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:50%;
+}
+
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+.skills-category {
+    margin-bottom: 30px;
+}
+
+.skills-category h3 {
+    color: #00d9ff;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+    border-left: 4px solid #00d9ff;
+    padding-left: 10px;
+}
+.skill{
+background:#1e293b;
+padding:20px;
+border-radius:15px;
+text-align:center;
+transition:.3s;
+}
+
+.skill:hover{
+transform:translateY(-5px);
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+color:#38bdf8;
+margin-bottom:10px;
+}
+.certificates{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.certificate-card{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+text-align:center;
+transition:.3s;
+border:1px solid rgba(56,189,248,0.2);
+}
+
+.certificate-card:hover{
+transform:translateY(-8px);
+border-color:#38bdf8;
+box-shadow:0 10px 25px rgba(56,189,248,0.2);
+}
+
+.certificate-card h3{
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+.certificate-card p{
+color:#cbd5e1;
+font-size:14px;
+}
+.education-box{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+text-align:center;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:15px;
+font-size:18px;
+}
+
+footer{
+background:#020617;
+text-align:center;
+padding:20px;
+margin-top:50px;
+}
+
+.typing{
+color:#38bdf8;
+font-weight:600;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+.about{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+nav{
+display:none;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">AQSA SABIR</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#experiences">Experiences</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+
+<h1>Hi, I'm <span>Aqsa Sabir</span></h1>
+
+<h2>
+I'm a <span class="typing"></span>
+</h2>
+
+<p>
+Passionate Software Engineer with experience in Artificial Intelligence,
+Machine Learning, Python Programming, Mobile Development, Web Development,Software Development, Databases,
+and Operating Systems.
+</p>
+
+<a href="#projects" class="btn">View Projects</a>
+<a href="#contact" class="btn">Contact Me</a>
+
+</section>
+
+<section id="about">
+<h2 class="title">About Me</h2>
+<div class="about">
+<div class="profile">
+    <img src="aqsa.jpg.jpg" alt="Aqsa Sabir">
+</div>
+<div>
+<p>
+Software Engineering graduate with expertise in Python, C++, Web Development, Database
+Management, and Operating Systems. Passionate about Artificial Intelligence, Machine Learning,
+and Software Development. Developed and delivered various web applications using
+ MERN Stack (MongoDB, Express.js, React.js, Node.js) and Laravel, focusing on scalable backend 
+ systems, responsive user interfaces, and database management.
+</p>
+<br>
+<p>
+I enjoy building real-world solutions through innovative technologies and
+have worked on multiple academic and development projects involving AI,
+Web development, Operating Systems, and Flutter applications.I am highly 
+motivated to continuously improve my skills, stay up to date with emerging 
+technologies, and grow professionally in line with evolving industry trends.
+</p>
+
+</div>
+</div>
+<section id="skills">
+
+    <h2 class="title">Skills</h2>
+
+    <div class="skills-category">
+        <h3>Programming Languages</h3>
+        <div class="skills-grid">
+            <div class="skill">Python</div>
+            <div class="skill">C++</div>
+            <div class="skill">Java</div>
+            <div class="skill">JavaScript</div>
+        </div>
+    </div>
+
+    <div class="skills-category">
+        <h3>Web Development</h3>
+        <div class="skills-grid">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+        </div>
+    </div>
+
+    <div class="skills-category">
+        <h3>Mobile App Development</h3>
+        <div class="skills-grid">
+            <div class="skill">Flutter</div>
+            <div class="skill">java</div>
+            <div class="skill">Android Studio</div>
+        </div>
+    </div>
+
+    <div class="skills-category">
+        <h3>Machine Learning & AI</h3>
+        <div class="skills-grid">
+            <div class="skill">Machine Learning</div>
+            <div class="skill">Deep Learning</div>
+            <div class="skill">TensorFlow</div>
+            <div class="skill">CNN</div>
+        </div>
+    </div>
+
+    <div class="skills-category">
+        <h3>Database & Core Concepts</h3>
+        <div class="skills-grid">
+            <div class="skill">MySQL</div>
+            <div class="skill">OOP</div>
+            <div class="skill">Operating Systems</div>
+        </div>
+    </div>
+    <div class="skills-category">
+        <h3>Tools And Technologies</h3>
+        <div class="skills-grid">
+            <div class="skill">Matlab</div>
+            <div class="skill">Cisco Packet Tracer</div>
+            <div class="skill">Netbeans</div>
+            <div class="skill">Oracle</div>
+        </div>
+    </div>
+    <div class="skills-category">
+        <h3>Soft Skills</h3>
+        <div class="skills-grid">
+            <div class="skill">Report Writing</div>
+            <div class="skill">Time Management</div>
+            <div class="skill">Research Paper</div>
+            <div class="skill">MS Word/PowerPoint</div>
+        </div>
+        <div class="skills-category">
+        <h3>Web Development Paths </h3>
+        <div class="skills-grid">
+            <div class="skill">MERN Stake Development(MongoDB,Express.js,React.js,Node.js)</div>
+            <div class="skill">Laravel Development(php, laravel) </div>
+            
+        </div>
+    </div>
+
+</section>
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>Chibi Trainer(FYP)</h3>
+<p>
+AI-powered fitness training platform that uses avatars to guide users and
+help maintain correct exercise posture.
+</p>
+</div>
+
+<div class="card">
+<h3>Face Mask Detection System(Python Project)</h3>
+<p>
+Real-time face mask detection using OpenCV, CNN and TensorFlow with alert
+generation and violation recording.
+</p>
+</div>
+
+<div class="card">
+<h3>IIUI Shell(Operating system)</h3>
+<p>
+Custom Python shell with encryption, compression, calculator,
+history management, I/O redirection and GUI terminal support.
+</p>
+</div>
+<div class="card">
+<h3>Traffic Guard AI(AI Project)</h3>
+<p>
+Developed TrafficGuard AI using YOLOv8, XGBoost, SHAP, LIME, 
+and GPT-based reporting for real-time accident detection and
+ explainable traffic risk analysis.
+</p>
+</div>
+<div class="card">
+<h3>Flight & Recipe Management Systems (C++)</h3>
+<p>
+Built menu-driven applications showcasing 
+object-oriented concepts such as classes, 
+inheritance, and polymorphism.
+</p>
+</div>
+<div class="card">
+<h3>Portfolio Website(Web Development) </h3>
+<p>
+Built a personal portfolio website using
+ HTML,CSS and Bootstrap to showcase projects and skills.
+</p>
+</div>
+<div class="card">
+<h3>MindEase Mental Health Plateform(MERN Development)</h3>
+<p>
+Developed MindEase, a mental health platform with Laravel,
+ MySQL, and Vue.js, offering interactive wellness support features.
+</p>
+</div>
+</div>
+
+<section id="experiences">
+
+<h2 class="title">Experience</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>Reverse 4k company</h3>
+<p>
+Position: Python And AI Intern<br>
+Duration:  1st July 2025 - 31st aug 2025<br>
+Worked on Python programming , machine learning projects and AI .
+</p>
+</div>
+
+<div class="card">
+<h3>iSeeWaves Pvt Ltd</h3>
+<p>
+Position: AI Engineerng Intern<br>
+Duration: 1st dec 2025 - 15 Jan 2026<br>
+Worked on Machine Learning and AI projects.
+</p>
+</div>
+
+<div class="card">
+<h3>Inter Service Public Releation ISPR</h3>
+<p>
+Position: ISPR Internship Programm<br>
+Duration: 12 Jan 2026 - 20 Feb 2026<br>
+
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2 class="title">Education</h2>
+
+<div class="education-box">
+
+<h3>BS Software Engineering</h3>
+<p>International Islamic University Islamabad (IIUI)</p>
+
+<br>
+
+<h3>FSC Pre Engineering</h3>
+<p>Army Public School And College APS PASSBAN RWP</p>
+<p>Federal Board</p>
+<p>2020 - 2022</p>
+
+</div>
+
+<br><br>
+
+<h2 class="title">Certificates</h2>
+
+<div class="certificates">
+
+<div class="certificate-card">
+<h3>Web Development Course</h3>
+<p>Issued By NAVTTC</p>
+</div>
+
+<div class="certificate-card">
+<h3>Python Programming And AI</h3>
+<p>Issued By Reverse 4K</p>
+</div>
+
+<div class="certificate-card">
+<h3>Participation in National AI Training Bootcamp</h3>
+<p>Issued By Ministry of IT</p>
+</div>
+
+<div class="certificate-card">
+<h3>ISPR Internship Program 2026</h3>
+<p>Issued By ISPR</p>
+</div>
+
+<div class="certificate-card">
+<h3>28th International Kangaroo Mathematics Contest 2018</h3>
+<p>Participation Certificate</p>
+</div>
+
+</div>
+
+<section id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="contact">
+
+<p>📧 aqsasabir2004@gmail.com</p>
+
+<p>💻 GitHub: https://github.com/aqsa147</p>
+
+<p>🔗 LinkedIn: https://www.linkedin.com/in/aqsa-sabir-7932a9366/</p>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Aqsa Sabir | Portfolio
+</footer>
+
+<script>
+
+const words = [
+"Software Engineer",
+"Web Developer",
+"AI Enthusiast",
+"Machine Learning Developer",
+"Flutter Developer",
+"Python Programmer"
+];
+
+let i = 0;
+let j = 0;
+let currentWord = "";
+let isDeleting = false;
+
+function type(){
+
+currentWord = words[i];
+
+if(!isDeleting){
+document.querySelector(".typing").textContent =
+currentWord.substring(0,j++);
+}else{
+document.querySelector(".typing").textContent =
+currentWord.substring(0,j--);
+}
+
+if(j === currentWord.length + 1){
+isDeleting = true;
+setTimeout(type,1000);
+return;
+}
+
+if(j === 0){
+isDeleting = false;
+i++;
+if(i === words.length){
+i = 0;
+}
+}
+
+setTimeout(type,isDeleting ? 50 : 100);
+}
+
+type();
+
+</script>
+
+</body>
+</html>
